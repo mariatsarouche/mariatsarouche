@@ -1,47 +1,31 @@
 # Hi 👋, I'm Maria Tsarouchi
 
-### Final-year Informatics & Telematics Student | Software Development & Cloud Infrastructure
-
-I'm a final-year Informatics and Telematics student interested in software development, backend engineering and cloud infrastructure.
-
-I'm currently developing a full-stack inventory management system for my thesis using Django REST Framework, React and PostgreSQL. I'm also participating in Kiroween, exploring AI-assisted development with Kiro.
-
-Alongside my projects, I'm continuously expanding my knowledge of software development, databases, cloud technologies and infrastructure automation.
+I'm a final-year Informatics and Telematics student interested in software development, backend engineering and cloud infrastructure. I'm currently developing a full-stack inventory management system for my thesis using Django REST Framework, React and PostgreSQL.
 
 **Fun fact:** 🐳 I learned the hard way why you should never casually run `docker compose down -v`. Thankfully, I had backups! Now I'm a strong believer in checking commands before executing them.
 
 ## Featured Projects
 
-### 🥗 [ChefHelper](https://github.com/mkoll02/ChefHelper)
-A collaborative Java project developed as part of a university team project. It focuses on recipe processing, ingredient management, quantity conversions and shopping list generation.
+### 👻 [Costume Companion](https://github.com/mariatsarouche/game-custom-companion)
+A ghost companion that reminds you to take breaks and gets spookier the longer you play or code, from spooky to scary to nightmare. Built for the Kiroween 2026 hackathon (Costume Contest).
 
-**My contributions:**
-- Implemented ingredient processing and quantity conversion functionality.
-- Worked on recipe processing and recipe display.
-- Contributed to duplicate checking and shopping list functionality.
-- Collaborated using Git and GitHub, including branch integration and merge conflict resolution.
+- **Three platforms, one engine:** a web demo, a Linux desktop app (Electron, `.deb`) that notices when a game starts, and a Kiro / VS Code extension that tracks coding time.
+- **Spec-driven with Kiro:** 8 specs, custom skills and steering, a read-only verifier agent, and several builder sessions in parallel.
+- **Tested:** about 1,780 tests, including property-based tests and mutation checks.
+- **Own art:** the ghost and its hats are drawn by me in Inkscape.
 
-**Technologies:** Java · Object-Oriented Programming · Git · GitHub
+[Live demo](https://game-custom-companion.vercel.app/) · [Downloads](https://github.com/mariatsarouche/game-custom-companion/releases/latest) · [Write-up](https://dev.to/mariatsarouche/what-i-learned-building-costume-companion-a-spooky-break-reminder-ghost-with-kiro-61c)
 
-### 📈 [Linear Regression from Scratch](https://github.com/mariatsarouche/linear-regression)
-An implementation of simple linear regression using NumPy, compared against Scikit-learn's LinearRegression on the California Housing dataset.
+**Technologies:** TypeScript · React · Vite · Electron · VS Code Extension API · Vitest · fast-check · Kiro
 
-**Technologies:** Python · NumPy · Scikit-learn
-
-### 🚧 Inventory Management System
-My current thesis project: a full-stack inventory management application featuring a Django REST Framework backend and a React frontend.
-
-**Technologies:** Python · Django REST Framework · React · PostgreSQL · Docker
-
-*Repository currently private while under development.*
 
 ## Currently Learning
 
 - Backend development with Django REST Framework
-- Frontend development with React
-- Containerization and deployment with Docker
 - Infrastructure automation with Ansible
-- Cloud technologies and software architecture
+- Cloud technologies and deployment
+- Software architecture and testing strategies (property-based and mutation testing)
+- Working effectively with AI coding agents: specs, steering and independent verification
 
 ## Connect with me
 
@@ -49,4 +33,4 @@ My current thesis project: a full-stack inventory management application featuri
 
 ## Tech Stack
 
-[![My Skills](https://skillicons.dev/icons?i=python,django,react,js,postgres,java,docker,ansible,git,linux)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=ts,react,vite,electron,vscode,nodejs,python,django,java,postgres,docker,ansible,git,linux)](https://skillicons.dev)
