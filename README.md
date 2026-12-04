@@ -7,16 +7,12 @@ I'm a final-year Informatics and Telematics student interested in software devel
 ## Featured Projects
 
 ### 👻 [Costume Companion](https://github.com/mariatsarouche/game-custom-companion)
-A ghost companion that reminds you to take breaks and gets spookier the longer you play or code, from spooky to scary to nightmare. Built for the Kiroween 2026 hackathon (Costume Contest).
-
-- **Three platforms, one engine:** a web demo, a Linux desktop app (Electron, `.deb`) that notices when a game starts, and a Kiro / VS Code extension that tracks coding time.
-- **Spec-driven with Kiro:** 8 specs, custom skills and steering, a read-only verifier agent, and several builder sessions in parallel.
-- **Tested:** about 1,780 tests, including property-based tests and mutation checks.
-- **Own art:** the ghost and its hats are drawn by me in Inkscape.
+A break-reminder ghost that gets spookier the longer you play or code. One TypeScript engine on three platforms: a web demo, a Linux desktop app (Electron) and a Kiro / VS Code extension. Built spec-first with Kiro for Kiroween 2026, with about 1,780 tests.
 
 [Live demo](https://game-custom-companion.vercel.app/) · [Downloads](https://github.com/mariatsarouche/game-custom-companion/releases/latest) · [Write-up](https://dev.to/mariatsarouche/what-i-learned-building-costume-companion-a-spooky-break-reminder-ghost-with-kiro-61c)
 
-**Technologies:** TypeScript · React · Vite · Electron · VS Code Extension API · Vitest · fast-check · Kiro
+### 🥗 [ChefHelper](https://github.com/mkoll02/ChefHelper) · team project
+A university team project in Java for recipes, ingredient conversions and shopping lists. I built the ingredient processing and quantity conversions, and handled branch integration and merge conflicts in the shared repo.
 
 
 ## Currently Learning
